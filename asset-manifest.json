@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/practicalWebDevCodeSandbox-/static/css/main.5c739a34.css",
+    "main.js": "/practicalWebDevCodeSandbox-/static/js/main.e096fca6.js",
+    "index.html": "/practicalWebDevCodeSandbox-/index.html",
+    "main.5c739a34.css.map": "/practicalWebDevCodeSandbox-/static/css/main.5c739a34.css.map",
+    "main.e096fca6.js.map": "/practicalWebDevCodeSandbox-/static/js/main.e096fca6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c739a34.css",
+    "static/js/main.e096fca6.js"
+  ]
+}
