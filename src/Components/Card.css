@@ -1,15 +1,13 @@
-.front {
-  display: block;
-  background-color: lightblue;
-  height: 100px;
-  width: 75px;
-  border: solid 2px red;
-}
+import "./Card.css";
 
-.back {
-  display: block;
-  background-color: black;
-  height: 100px;
-  width: 75px;
-  border: solid 2px red;
+export default function Card({ card, handleChoice, flipped }) {
+  return (
+    <div className="card">
+      {flipped ? (
+        <div className="front">{card.src}</div>
+      ) : (
+        <div className="back" onClick={() => handleChoice(card)} />
+      )}
+    </div>
+  );
 }
