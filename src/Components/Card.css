@@ -1,44 +1,15 @@
-.card {
-  height: 120px;
-  perspective: 1000px;
-  cursor: pointer;
+.front {
+  display: block;
+  background-color: lightblue;
+  height: 100px;
+  width: 75px;
+  border: solid 2px red;
 }
 
-.card-inner {
-  width: 100%;
-  height: 100%;
-  position: relative;
-  transition: transform 0.6s;
-  transform-style: preserve-3d;
-}
-
-.card-inner.flipped {
-  transform: rotateY(180deg);
-}
-
-.card-front,
-.card-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  border-radius: 15px;
-  font-size: 35px;
-  font-weight: bold;
-  backface-visibility: hidden;
-}
-
-.card-front {
-  background: #6478d9;
-  color: white;
-  border: 3px solid #4658b5;
-}
-
-.card-back {
-  background: #fff0d9;
-  color: #e28b39;
-  border: 3px solid #e9b66f;
-  transform: rotateY(180deg);
+.back {
+  display: block;
+  background-color: black;
+  height: 100px;
+  width: 75px;
+  border: solid 2px red;
 }
